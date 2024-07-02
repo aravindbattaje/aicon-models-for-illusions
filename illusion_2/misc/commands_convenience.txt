@@ -1,0 +1,145 @@
+NOTE: env DISPLAY=":1" is for remotely starting without display. Note this has to be done AFTER Xvfb is running in the background!
+That is, `sudo Xvfb :1 -screen 0 1024x768x24 </dev/null &`
+
+---------
+
+21x15x4 x 4
+
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 0.25 0.55 4 --stimuli-num-dots 75 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 0.65 0.95 4 --stimuli-num-dots 75 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 1.05 1.35 4 --stimuli-num-dots 75 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 1.45 1.75 4 --stimuli-num-dots 75 --use-cuda
+
+---------
+
+15x15x4 x 4 (lower rotation range, higher randomwalk range, 100 #dots)
+
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 1.4 15 --stimuli-flicker-start-stop-num 0.25 0.55 4 --stimuli-num-dots 100 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 1.4 15 --stimuli-flicker-start-stop-num 0.65 0.95 4 --stimuli-num-dots 100 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 1.4 15 --stimuli-flicker-start-stop-num 1.05 1.35 4 --stimuli-num-dots 100 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 1.4 15 --stimuli-flicker-start-stop-num 1.45 1.75 4 --stimuli-num-dots 100 --use-cuda
+
+---------
+
+15x21x4 x 4 (lower rotation range, higher randomwalk range, 100 #dots)
+
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 0.25 0.55 4 --stimuli-num-dots 100 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 0.65 0.95 4 --stimuli-num-dots 100 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 1.05 1.35 4 --stimuli-num-dots 100 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 1.45 1.75 4 --stimuli-num-dots 100 --use-cuda
+
+---------
+
+15x21x2 x 8 (lower rotation range, higher randomwalk range, 100 #dots)
+
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 0.25 0.35 2 --stimuli-num-dots 100 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 0.45 0.55 2 --stimuli-num-dots 100 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 0.65 0.75 2 --stimuli-num-dots 100 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 0.85 0.95 2 --stimuli-num-dots 100 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 1.05 1.15 2 --stimuli-num-dots 100 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 1.25 1.35 2 --stimuli-num-dots 100 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 1.45 1.55 2 --stimuli-num-dots 100 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 1.65 1.75 2 --stimuli-num-dots 100 --use-cuda
+
+---------
+For ping pong
+15x21x2 x 8
+
+env DISPLAY=":1" python run_experiments_rotation_and_pingpong.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-pingpong-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 0.25 0.35 2 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_pingpong.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-pingpong-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 0.45 0.55 2 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_pingpong.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-pingpong-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 0.65 0.75 2 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_pingpong.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-pingpong-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 0.85 0.95 2 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_pingpong.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-pingpong-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 1.05 1.15 2 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_pingpong.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-pingpong-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 1.25 1.35 2 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_pingpong.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-pingpong-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 1.45 1.55 2 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_pingpong.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-pingpong-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 1.65 1.75 2 --use-cuda
+
+---------
+For ping pong
+21x18x2 x 8
+
+env DISPLAY=":1" python run_experiments_rotation_and_pingpong.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-pingpong-start-stop-num 0 1.7 18 --stimuli-flicker-start-stop-num 0.25 0.35 2 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_pingpong.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-pingpong-start-stop-num 0 1.7 18 --stimuli-flicker-start-stop-num 0.45 0.55 2 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_pingpong.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-pingpong-start-stop-num 0 1.7 18 --stimuli-flicker-start-stop-num 0.65 0.75 2 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_pingpong.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-pingpong-start-stop-num 0 1.7 18 --stimuli-flicker-start-stop-num 0.85 0.95 2 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_pingpong.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-pingpong-start-stop-num 0 1.7 18 --stimuli-flicker-start-stop-num 1.05 1.15 2 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_pingpong.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-pingpong-start-stop-num 0 1.7 18 --stimuli-flicker-start-stop-num 1.25 1.35 2 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_pingpong.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-pingpong-start-stop-num 0 1.7 18 --stimuli-flicker-start-stop-num 1.45 1.55 2 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_pingpong.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-pingpong-start-stop-num 0 1.7 18 --stimuli-flicker-start-stop-num 1.65 1.75 2 --use-cuda
+
+---------
+
+21x21x4 x 8
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-randomwalk-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 0.25 0.55 4 --stimuli-num-dots 100 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-randomwalk-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 0.65 0.95 4 --stimuli-num-dots 100 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-randomwalk-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 1.05 1.35 4 --stimuli-num-dots 100 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-randomwalk-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 1.45 1.75 4 --stimuli-num-dots 100 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-randomwalk-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 1.85 2.15 4 --stimuli-num-dots 100 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-randomwalk-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 2.25 2.55 4 --stimuli-num-dots 100 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-randomwalk-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 2.65 2.95 4 --stimuli-num-dots 100 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-randomwalk-start-stop-num 0 2.0 21 --stimuli-flicker-start-stop-num 3.05 3.35 4 --stimuli-num-dots 100 --use-cuda
+
+---------
+
+15x15x4 x 4
+
+python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 0.25 0.55 4 --stimuli-num-dots 75 --use-cuda
+python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 0.65 0.95 4 --stimuli-num-dots 75 --use-cuda
+python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 1.05 1.35 4 --stimuli-num-dots 75 --use-cuda
+python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 1.45 1.75 4 --stimuli-num-dots 75 --use-cuda
+
+
+---------
+
+21x15x2 x 8
+
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 0.25 0.35 2 --stimuli-num-dots 75 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 0.45 0.55 2 --stimuli-num-dots 75 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 0.65 0.75 2 --stimuli-num-dots 75 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 0.85 0.95 2 --stimuli-num-dots 75 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 1.05 1.15 2 --stimuli-num-dots 75 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 1.25 1.35 2 --stimuli-num-dots 75 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 1.45 1.55 2 --stimuli-num-dots 75 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -300 300 21 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 1.65 1.75 2 --stimuli-num-dots 75 --use-cuda
+
+---------
+
+15x15x2 x 8
+
+python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 0.25 0.35 2 --stimuli-num-dots 75 --use-cuda
+python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 0.45 0.55 2 --stimuli-num-dots 75 --use-cuda
+python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 0.65 0.75 2 --stimuli-num-dots 75 --use-cuda
+python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 0.85 0.95 2 --stimuli-num-dots 75 --use-cuda
+python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 1.05 1.15 2 --stimuli-num-dots 75 --use-cuda
+python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 1.25 1.35 2 --stimuli-num-dots 75 --use-cuda
+python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 1.45 1.55 2 --stimuli-num-dots 75 --use-cuda
+python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -210 210 15 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 1.65 1.75 2 --stimuli-num-dots 75 --use-cuda
+
+---------
+
+41x15x2 x 8
+
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -600 600 41 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 0.25 0.35 2 --stimuli-num-dots 75 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -600 600 41 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 0.45 0.55 2 --stimuli-num-dots 75 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -600 600 41 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 0.65 0.75 2 --stimuli-num-dots 75 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -600 600 41 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 0.85 0.95 2 --stimuli-num-dots 75 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -600 600 41 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 1.05 1.15 2 --stimuli-num-dots 75 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -600 600 41 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 1.25 1.35 2 --stimuli-num-dots 75 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -600 600 41 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 1.45 1.55 2 --stimuli-num-dots 75 --use-cuda
+env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -600 600 41 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 1.65 1.75 2 --stimuli-num-dots 75 --use-cuda
+
+
+
+------------------------------------
+
+If you want to reanalyze archived runs and use `dump_experiment_tars_data_rotation_and_randomwalk.py`, it might make sense
+to change the temporary directory to RAMFS type. The files involve a LOT of tiny files which may saturate inodes on the one hand,
+if the temporary directory by default is on disk. On the other hand, when running multiple such scripts, the page cache
+won't do a good job anyway analyzing the data from temporary directory. So, it makes sense to essentially page-cacheify
+everything by using temporary file system on RAM. Note: there may be unexpected issues if you don't have enough RAM!
+Use temporarily setting TMPDIR using environment variable like above:
+
+env TMPDIR=<tmpfs_mount_location> python dump_experiment_tars_data_rotation_and_randomwalk.py ...
+
+And to mount tmpfs,
+sudo mount -t tmpfs -o size=20G tmpfs <tmpfs_mount_location>

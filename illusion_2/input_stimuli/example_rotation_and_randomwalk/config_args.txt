@@ -1,0 +1,1 @@
+StimulusConfig(rotate_speed=100.0, randomwalk_speed=0.5, flicker_freq=0.95, dot_size=0.016666666666666666, canvas_size=400, donut_inner_dia=0.5, donut_outer_dia=0.8, num_dots=100, only_record=False, num_frames_to_record=300, record_output_dir=PosixPath('output/luminance_donut_random_init_placement_rotation_and_randomwalk'))

@@ -1,0 +1,1 @@
+{"move_speed": 50, "flicker_freq": 0.1, "dot_size": 0.016666666666666666, "canvas_size": 400, "donut_inner_dia": 0.5, "donut_outer_dia": 0.8, "num_rings": 2, "num_dots_per_ring": 7, "num_frames_to_record": 300}
