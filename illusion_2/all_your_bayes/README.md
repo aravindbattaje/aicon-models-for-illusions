@@ -1,23 +1,5 @@
 # All your Bayes are belong to us
 
-This is the rallying cry of roboticists everywhere! Because let's face it: Bayes is king. So if you want to stay ahead of the curve, you better make sure all your Bayes are in order. Otherwise, you might just find yourself on the wrong side of the algorithm.
+This folder contains (most of) the functional elements used in AICON (Active InterCONnect), available as a library to be used by the parent folders.
 
-## Jokes aside, what is this?
-
-TODO
-
-- Package containing a few instances of Bayes filters
-- Catered to build networks of filters (interconnected recursive estimators)
-
-## Installation
-
-TODO
-
-## Examples
-
-TODO
-
-## Todos
-
-- [ ] Add tests for all filters
-- [ ] Add usage examples in Python notebooks
+In the context of the (top-level) repository, this is not intended to be used directly!! You are also not allowed to use any part of this library without the permission of the authors!!
