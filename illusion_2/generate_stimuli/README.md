@@ -9,7 +9,7 @@ Execute the scripts within this folder to get an interactive window with the ill
 Example:
 
 ```
-$ python luminance/donut/random_init_placement/pure_rotation.py -h
+$ uv run python luminance/donut/random_init_placement/pure_rotation.py -h
 usage: pure_rotation.py [-h] --rotate-speed INT --flicker-freq FLOAT [--dot-size FLOAT]
                         [--canvas-size INT] [--donut-inner-dia FLOAT]
                         [--donut-outer-dia FLOAT] [--num-dots INT]
@@ -55,17 +55,22 @@ To use these outputs as input stimuli for the model, you could either
 
 ## Graphics generation dependency
 
-This depends on [py5](https://py5coding.org/index.html). An important dependency for this is JRE 17+.
+This depends on [py5](https://py5coding.org/index.html) (>=0.10.7a0), which is installed along with all the other dependencies by `uv sync` (see the [README in the parent folder](../README.md)). An important dependency for py5 is a Java runtime (JRE 17+, 21+ preferred), which is NOT installed by `uv sync`.
 
-JRE was installed through the wonderful convenience script [install-jdk](https://github.com/jyksnw/install-jdk). After pip installing that, run the following command:
+If you don't have Java installed already, you can install a local copy with the convenience script [install-jdk](https://github.com/jyksnw/install-jdk) (included as a project dependency):
 
 ```bash
-python -c "import jdk; print('Java installed to', jdk.install('17'))"
+uv run python -c "import jdk; print('Java installed to', jdk.install('21'))"
 ```
-This installs a local copy and provides output similar to following: `Java installed to /home/$USER/.jdk/jdk-17.0.9+9`
+This provides output similar to following: `Java installed to /home/$USER/.jdk/jdk-21.0.x+y`
 
+### Linux notes
 
-NOTE: I already tried the p5py package, which is a port of p5 to Python (not Python mode of Processing). This did not work out great, because the library is pretty premature and badly documented.
+py5 needs a display, even when only recording frames (e.g., with `--only-record` or via the `run_experiments_XXX.py` scripts). On a headless machine (server, container), use a virtual display such as Xvfb, e.g., `xvfb-run -a uv run python ...`. See also `misc/commands_convenience.txt` in the parent folder.
+
+### macOS notes
+
+py5 versions prior to 0.10.7a0 had significant issues on macOS (Java AWT threading crashes, window focus problems). These have been resolved in newer versions. If you encounter issues, ensure you are using py5 >=0.10.7a0 with JDK 21+.
 
 ## Creating animations of the illusions from saved image files
 

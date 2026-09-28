@@ -56,7 +56,10 @@ class StimulusConfig:
     will be recorded with static donut, 
     and the other half with moving donut."""
 
-    record_output_dir : Path = Path(f"output/{__file__.replace('/', '_').replace('.py', '')}")
+    record_output_dir : Path = Path("output") / "_".join(
+        Path(__file__).resolve().relative_to(
+            next(p for p in Path(__file__).resolve().parents if p.name == "generate_stimuli")
+        ).with_suffix("").parts)
     """The directory where the output will be saved (relative or absolute)."""
 
     def __post_init__(self):

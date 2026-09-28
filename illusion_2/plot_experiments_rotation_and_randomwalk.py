@@ -188,7 +188,7 @@ def main(config_args: PlotMultipleRotationAndRandomWalkExperimentData):
             vmin=0,
             vmax=(np.log(POWER_SHIFT_CAP_MAX) if config_args.cap_estimates else None),
             robust=True, # if no-cap, be resistant to outliers
-            cmap='mako', cbar_kws={'label': '$\log_e$(Power shift)'},
+            cmap='mako', cbar_kws={'label': r'$\log_e$(Power shift)'},
             mask=mask_table,
             )
         ax[0].set_title(f"Peak power shift")
