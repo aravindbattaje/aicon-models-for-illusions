@@ -3,12 +3,12 @@ import cv2
 from identify_star_shapes import detect_single_star_shapes, star_shapes_enum, masks
 
 class SingleShapeKF():
-    def __init__(self, id_name):
+    def __init__(self, id_name, default_motion_noise=2.5):
         self.sta = np.zeros(2) # Center X and Y
         self.cov = np.eye(2)
         self.id_name = id_name
 
-        self._default_motion_noise = np.eye(2) * 2.5
+        self._default_motion_noise = np.eye(2) * default_motion_noise
         self._default_meas_noise = np.eye(2) * 0.1
 
     def process(self, meas=None, motion_noise=None, meas_noise=None):
@@ -34,8 +34,10 @@ class SingleShapeKF():
         return self.id_name
 
 class StarShapeKF():
-    def __init__(self):
+    def __init__(self, default_motion_noise=2.5):
         self.filters = []
+        # Process noise of each single-shape filter
+        self.default_motion_noise = default_motion_noise
 
     def process(self, meas_img, meas_color=None, shape_delete_threshold=5):
         identified_shapes_from_direct_img = detect_single_star_shapes(meas_img)
@@ -176,7 +178,7 @@ class StarShapeKF():
 
     def _create_new_filter_and_process(self, name, meas):
         ret_ix = len(self.filters)
-        self.filters.append(SingleShapeKF(name))
+        self.filters.append(SingleShapeKF(name, self.default_motion_noise))
         # The motion noise for this first step is deliberately made pretty high
         # so as to adapt to the measurement as quickly. If motion noise
         # is too low here, it'll take a moment to go from zeros to meas value

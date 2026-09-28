@@ -78,10 +78,25 @@ for it in range(0, len(run_seq_raw), 2):
     step = [images[run_seq_raw[it]][0], images[run_seq_raw[it]][1], int(run_seq_raw[it+1])]
     run_seq.append(step)
 
+# Optional model parameters, section [ModelParameters] of the run config.
+# Both default to the published values, so a config without the section
+# reproduces the published results exactly.
+#   shape_process_noise: process noise of each shape estimator (default 2.5)
+#   color_process_noise_gain: multiplies all color process noise, i.e. the
+#       noise used without shape feedback (5.0, which also sets the initial
+#       color covariance) and the shape-derived noise after clipping (default 1)
+MODEL_PARAMETER_DEFAULTS = {'shape_process_noise': 2.5, 'color_process_noise_gain': 1.0}
+model_params = config['ModelParameters'] if config.has_section('ModelParameters') else {}
+unknown_model_params = set(model_params) - set(MODEL_PARAMETER_DEFAULTS)
+assert not unknown_model_params, f'Unknown [ModelParameters] keys: {sorted(unknown_model_params)}'
+SHAPE_PROCESS_NOISE = float(model_params.get('shape_process_noise', MODEL_PARAMETER_DEFAULTS['shape_process_noise']))
+COLOR_PROCESS_NOISE_GAIN = float(model_params.get('color_process_noise_gain', MODEL_PARAMETER_DEFAULTS['color_process_noise_gain']))
+
 # Initialize the two main filters
 img_size = run_seq[0][0].shape[:2]
-color_module = ImageColorKF(img_size, meas_noise_scale=0.33)
-shape_module = StarShapeKF()
+color_module = ImageColorKF(img_size, meas_noise_scale=0.33,
+                            default_motion_noise_scale=5.0 * COLOR_PROCESS_NOISE_GAIN)
+shape_module = StarShapeKF(default_motion_noise=SHAPE_PROCESS_NOISE)
 
 SUPPORTED_EXECUTION_STRATEGIES = [
     'default',
@@ -156,6 +171,8 @@ for img, img_hsv, times in run_seq:
                 shape_module_cov_mask > shape_prop[1] * SHAPE_COV_MULTIPLIER))
             shape_module_cov_mask[inside_shape_ix] = shape_prop[1] * SHAPE_COV_MULTIPLIER
         shape_module_cov_mask = np.clip(shape_module_cov_mask, 1e-1, SHAPE_DELETE_COV_THRESH)
+        if COLOR_PROCESS_NOISE_GAIN != 1.0:
+            shape_module_cov_mask = shape_module_cov_mask * COLOR_PROCESS_NOISE_GAIN
 
         if len(filtered_shape_masks) >= 1:
             final_shape_mask = filtered_shape_masks[0]

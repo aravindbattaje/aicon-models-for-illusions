@@ -31,14 +31,14 @@ class PixelColorKF():
 
 
 class ImageColorKF():
-    def __init__(self, img_size, meas_noise_scale=1, force_cpu=True):
+    def __init__(self, img_size, meas_noise_scale=1, force_cpu=True, default_motion_noise_scale=5.0):
         self.height = img_size[0]
         self.width = img_size[1]
 
         if force_cpu:
             jax.config.update('jax_platform_name', 'cpu')
 
-        self._default_motion_noise_scale = 5.0
+        self._default_motion_noise_scale = default_motion_noise_scale
         self.meas_noise_scale = meas_noise_scale
 
         self.filter_bank_stas = jnp.zeros((self.height * self.width, 2)) # (N, 2)
