@@ -1,0 +1,33 @@
+[project]
+name = "aicon-illusion-1"
+version = "0.1.0"
+description = "Computational model (AICON) for Illusion 1: Fill-in Color After-Effect Illusion"
+requires-python = ">=3.13"
+# NOTE: The model was originally developed with jax 0.3.17, numpy 1.23, opencv 4.6
+# and matplotlib 3.5 (Python 3.8-3.10). The versions locked in uv.lock were verified
+# to reproduce the original model's after-effect results for all configurations in
+# run_configs (internal states agree up to float32 rounding). Please re-verify before
+# upgrading the locked versions (e.g., with `uv lock --upgrade`).
+dependencies = [
+    # Color filter (Kalman filter bank; runs on CPU)
+    "jax>=0.11",
+
+    # Core numerics
+    "numpy>=2.0",
+
+    # Image processing (shape filter, color space conversions)
+    "opencv-python-headless>=4.11",
+
+    # Plotting of model outputs
+    "matplotlib>=3.9",
+
+    # Storing repository metadata alongside results (optional at runtime)
+    "gitpython>=3.1",
+]
+
+[dependency-groups]
+# For the exploratory notebook in misc/
+notebook = [
+    "jupyter>=1.1",
+    "scipy>=1.13",
+]
