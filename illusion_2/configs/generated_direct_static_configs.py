@@ -39,3 +39,19 @@ generated_direct_configs_dict["direct_random_rotation_and_randomwalk"] = Experim
             Path.cwd() / "generate_stimuli" / "output" / "luminance_donut_random_init_placement_rotation_and_randomwalk"),
         ),
 )
+
+generated_direct_configs_dict["direct_square_rotation_and_walk"] = ExperimentConfig(
+    name="direct_square_rotation_and_walk",
+    io_config=IOConfig(
+        input_stimuli_dir = (
+            Path.cwd() / "generate_stimuli" / "output" / "luminance_square_rotation_and_walk"),
+        ),
+)
+
+generated_direct_configs_dict["direct_random_rotation_different_speeds"] = ExperimentConfig(
+    name="direct_random_rotation_different_speeds",
+    io_config=IOConfig(
+        input_stimuli_dir = (
+            Path.cwd() / "generate_stimuli" / "output" / "luminance_donut_random_init_placement_rotation_different_speeds"),
+        ),
+)

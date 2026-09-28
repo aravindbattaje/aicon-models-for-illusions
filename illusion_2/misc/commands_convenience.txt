@@ -128,7 +128,24 @@ env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rot
 env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -600 600 41 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 1.45 1.55 2 --stimuli-num-dots 75 --use-cuda
 env DISPLAY=":1" python run_experiments_rotation_and_randomwalk.py --stimuli-rotation-start-stop-num -600 600 41 --stimuli-randomwalk-start-stop-num 0 0.7 15 --stimuli-flicker-start-stop-num 1.65 1.75 2 --stimuli-num-dots 75 --use-cuda
 
+---------
+Choi et al. 2014
 
+9x5 x 2
+env DISPLAY=":1" python run_experiments_choi2014.py --stimuli-rotation-start-stop-num -120 120 9 --stimuli-flicker-start-stop-num 0.35 0.65 2 --stimuli-num-dots-per-ring 3 30 6 --use-cuda
+env DISPLAY=":1" python run_experiments_choi2014.py --stimuli-rotation-start-stop-num -120 120 9 --stimuli-flicker-start-stop-num 0.95 1.25 2 --stimuli-num-dots-per-ring 3 30 6 --use-cuda
+
+---------
+Wu et al. 2024
+
+python run_experiments_wu2024.py --stimuli-rotation-start-stop-num -120 120 9 --stimuli-walking-start-stop-num 0 0.7 8 --stimuli-flicker-start-stop-num 0.35 0.65 2 --use-cuda
+python run_experiments_wu2024.py --stimuli-rotation-start-stop-num -120 120 9 --stimuli-walking-start-stop-num 0 0.7 8 --stimuli-flicker-start-stop-num 0.95 1.25 2 --use-cuda
+
+---------
+Peirce 2013
+
+python run_experiments_peirce2013.py --stimuli-rotate-speed-limits-start-stop-num 30 210 19 --stimuli-flicker-start-stop-num 0.35 0.65 2 --use-cuda
+python run_experiments_peirce2013.py --stimuli-rotate-speed-limits-start-stop-num 30 210 19 --stimuli-flicker-start-stop-num 0.95 1.25 2 --use-cuda
 
 ------------------------------------
 

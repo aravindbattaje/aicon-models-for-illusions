@@ -165,7 +165,6 @@ class MIMEKF(ABC, Module):
 
     def predict(self, u, custom_motion_noise=None):
         u = torch.atleast_1d(u) # Force scalar to be 1D
-        self.state_mean = self.motion_model(self.state_mean, u)
 
         # NOTE following is a hacky code to ensure that the jacobians are atleast 2D
         # But it fails in a crucial way (refer to the comment in implicit_measurement_model_eval_and_jac())
@@ -173,6 +172,7 @@ class MIMEKF(ABC, Module):
         # G_t = torch.atleast_2d(
         #     self.motion_model_jac(self.state_mean, u))
         G_t = self.motion_model_jac(self.state_mean, u)
+        self.state_mean = self.motion_model(self.state_mean, u)
 
         motion_noise = self._R if custom_motion_noise is None else custom_motion_noise
         self.state_cov = torch.matmul(G_t, torch.matmul(self.state_cov, G_t.t())) + motion_noise
