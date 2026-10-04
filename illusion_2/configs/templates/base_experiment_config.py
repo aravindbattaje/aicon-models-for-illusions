@@ -47,6 +47,12 @@ class ExperimentConfig:
     use_cuda : bool = False
     """If True, CUDA will be used for PyTorch, if available"""
 
+    # Ablation switch. The default is the full model.
+    lum_from_motion_enabled : bool = True
+    """If False, skip ObjectLuminanceFilter.update_from_fast_path, i.e. the
+    luminance-side update through the central motion-luminance
+    (spatiotemporal) interconnection."""
+
     _cached_device = None
     @property
     def device(self):

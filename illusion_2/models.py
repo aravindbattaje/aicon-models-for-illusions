@@ -375,11 +375,12 @@ class LuminanceSilencingByMotionModel:
             self.object_motion_filter.get_object_motion_cov(),
             objdata_ix,
             ix=step_ix)
-        self.object_luminance_filter.update_from_fast_path(
-            self.object_motion_filter.get_object_motion_mean(),
-            self.object_motion_filter.get_object_motion_cov(),
-            objdata_ix,
-            ix=step_ix)
+        if self.config_args.lum_from_motion_enabled:
+            self.object_luminance_filter.update_from_fast_path(
+                self.object_motion_filter.get_object_motion_mean(),
+                self.object_motion_filter.get_object_motion_cov(),
+                objdata_ix,
+                ix=step_ix)
 
         # Dump filter states
         self.object_luminance_filter.dump_states(
