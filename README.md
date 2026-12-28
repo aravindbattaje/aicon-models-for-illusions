@@ -12,6 +12,4 @@ Please find the READMEs for setup and usage of each model in the corresponding f
 
 ## License
 
-Currently, the license is prohibitive. Please do not share or use this code outside the purview of peer review.
-
-However, the code will be open-sourced upon publication of the paper. The current plan is to release the code with the [GNU Lesser General Public License v3.0](https://www.gnu.org/licenses/lgpl-3.0.en.html).
+This code is licensed under the [GNU Lesser General Public License v3.0](./COPYING.LESSER). See [LICENSE.md](./LICENSE.md) for details.
