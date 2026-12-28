@@ -1,6 +1,6 @@
 # Computational model for "Illusion 2: Silencing by Motion"
 
-This folder contains the computational model for the illusion "Silencing by Motion" as described in the paper "An Information Processing Pattern from Robotics Predicts Unknown Properties of the Human Visual System".
+This folder contains the computational model for the illusion "Silencing by Motion" as described in the paper "Robotic Models for Robust Information Processing Predict Idiosyncrasies of Human Vision".
 
 ## Setup
 

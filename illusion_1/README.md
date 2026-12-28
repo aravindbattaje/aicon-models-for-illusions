@@ -1,6 +1,6 @@
 # Computational model for "Illusion 1: Fill-in Color After-Effect Illusion"
 
-This folder contains the computational model for the fill-in color after-effect illusion as described in the paper "An Information Processing Pattern from Robotics Predicts Unknown Properties of the Human Visual System".
+This folder contains the computational model for the fill-in color after-effect illusion as described in the paper "Robotic Models for Robust Information Processing Predict Idiosyncrasies of Human Vision".
 
 ## Setup
 
